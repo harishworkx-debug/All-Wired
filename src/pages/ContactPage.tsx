@@ -51,7 +51,7 @@ export default function ContactPage() {
     <>
       <Seo
         title="Contact Electrician American Fork UT | All Wired LLC"
-        description="Contact our licensed electrician in American Fork, UT. All Wired LLC provides fast electrical repairs, 200A panel upgrades, EV chargers, and lighting. Call (801) 800-2828 for a free quote."
+        description="Contact our licensed electrician in American Fork, UT. All Wired LLC provides fast electrical repairs, 200A panel upgrades, EV chargers, and lighting. Call (385) 553-0246 for a free quote."
         path="/contact"
         jsonLd={jsonLd}
       />

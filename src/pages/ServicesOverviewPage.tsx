@@ -65,7 +65,7 @@ export default function ServicesOverviewPage() {
     <>
       <Seo
         title="Electrical Services in American Fork, UT | All Wired LLC"
-        description="Comprehensive residential and commercial electrical services in American Fork, UT. Panel upgrades, EV chargers, wiring, repairs, and lighting. Call (801) 800-2828."
+        description="Comprehensive residential and commercial electrical services in American Fork, UT. Panel upgrades, EV chargers, wiring, repairs, and lighting. Call (385) 553-0246."
         path="/services"
         jsonLd={jsonLd}
       />

@@ -11,7 +11,7 @@ export function localBusinessSchema() {
     alternateName: BUSINESS.name,
     description: `${BUSINESS.legalName} is a licensed electrician based in ${BUSINESS.address.city}, ${BUSINESS.address.state} providing electrical repair, panel upgrades, EV charger installation, and remodel electrical services.`,
     url: BUSINESS.website,
-    telephone: '+1-801-800-2828',
+    telephone: '+1-385-553-0246',
     image: `${SITE_URL}/icon-192.png`,
     priceRange: '$$',
     paymentAccepted: BUSINESS.paymentMethods.join(', '),
@@ -67,7 +67,7 @@ export function organizationSchema() {
     name: BUSINESS.legalName,
     alternateName: BUSINESS.name,
     url: BUSINESS.website,
-    telephone: '+1-801-800-2828',
+    telephone: '+1-385-553-0246',
     logo: `${SITE_URL}/icon-192.png`,
     address: {
       '@type': 'PostalAddress',

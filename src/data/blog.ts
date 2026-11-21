@@ -43,7 +43,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: '7 Signs Your Home Needs an Electrical Panel Upgrade',
     seoTitle: '7 Signs Your Home Needs an Electrical Panel Upgrade | All Wired',
     metaDescription:
-      'Is your breaker panel tripping constantly or outdated? Discover 7 critical signs you need an electrical panel upgrade in American Fork, UT. Call (801) 800-2828.',
+      'Is your breaker panel tripping constantly or outdated? Discover 7 critical signs you need an electrical panel upgrade in American Fork, UT. Call (385) 553-0246.',
     mainKeyword: 'Electrical panel upgrade',
     secondaryKeywords: [
       'electrical panel upgrade American Fork',
@@ -150,7 +150,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'How Much Does EV Charger Installation Cost in Utah?',
     seoTitle: 'How Much Does EV Charger Installation Cost in Utah? | All Wired',
     metaDescription:
-      'Planning to install a Level 2 home EV charger in Utah? Learn accurate installation costs, 240V circuit factors, and panel upgrade requirements. Call (801) 800-2828.',
+      'Planning to install a Level 2 home EV charger in Utah? Learn accurate installation costs, 240V circuit factors, and panel upgrade requirements. Call (385) 553-0246.',
     mainKeyword: 'EV charger installation cost Utah',
     secondaryKeywords: [
       'Level 2 EV charger installation cost',
@@ -229,7 +229,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'When Should You Replace an Electrical Breaker?',
     seoTitle: 'When Should You Replace an Electrical Breaker? | All Wired',
     metaDescription:
-      'Wondering if a circuit breaker is bad? Learn the signs of failing breakers, diagnostic steps, and when to replace them in American Fork, UT. Call (801) 800-2828.',
+      'Wondering if a circuit breaker is bad? Learn the signs of failing breakers, diagnostic steps, and when to replace them in American Fork, UT. Call (385) 553-0246.',
     mainKeyword: 'Electrical breaker replacement',
     secondaryKeywords: [
       'circuit breaker repair American Fork',
@@ -292,7 +292,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Level 1 vs Level 2 EV Charging for Homeowners',
     seoTitle: 'Level 1 vs Level 2 EV Charging for Homeowners | All Wired',
     metaDescription:
-      'Comparing Level 1 trickle charging vs Level 2 240V charging for your home. Charging speeds, installation requirements, and Utah benefits. Call (801) 800-2828.',
+      'Comparing Level 1 trickle charging vs Level 2 240V charging for your home. Charging speeds, installation requirements, and Utah benefits. Call (385) 553-0246.',
     mainKeyword: 'Level 2 EV charger',
     secondaryKeywords: [
       'Level 1 vs Level 2 charging time',
@@ -357,7 +357,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Common Electrical Problems in Older Homes',
     seoTitle: 'Common Electrical Problems in Older Homes | All Wired',
     metaDescription:
-      'Living in an older Utah home? Learn about common electrical hazards: ungrounded wiring, cloth insulation, aluminum circuits, and panel limits. Call (801) 800-2828.',
+      'Living in an older Utah home? Learn about common electrical hazards: ungrounded wiring, cloth insulation, aluminum circuits, and panel limits. Call (385) 553-0246.',
     mainKeyword: 'Home electrical problems',
     secondaryKeywords: [
       'older home electrical issues American Fork',
@@ -433,7 +433,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Why Do Circuit Breakers Keep Tripping?',
     seoTitle: 'Why Do Circuit Breakers Keep Tripping? | All Wired',
     metaDescription:
-      'Circuit breaker tripping over and over? Discover the 4 most common causes: overloads, short circuits, ground faults, and bad breakers. Call (801) 800-2828.',
+      'Circuit breaker tripping over and over? Discover the 4 most common causes: overloads, short circuits, ground faults, and bad breakers. Call (385) 553-0246.',
     mainKeyword: 'Circuit breaker keeps tripping',
     secondaryKeywords: [
       'circuit breaker keeps tripping Utah',
@@ -510,7 +510,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'What to Know Before Installing Outdoor Lighting',
     seoTitle: 'What to Know Before Installing Outdoor Lighting | All Wired',
     metaDescription:
-      'Planning outdoor or landscape lighting in Utah? Learn about weatherproofing, low voltage LED vs line voltage, and security lighting. Call (801) 800-2828.',
+      'Planning outdoor or landscape lighting in Utah? Learn about weatherproofing, low voltage LED vs line voltage, and security lighting. Call (385) 553-0246.',
     mainKeyword: 'Outdoor lighting installation',
     secondaryKeywords: [
       'outdoor lighting electrician American Fork',
@@ -576,7 +576,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Is Your Home Ready for a Backup Generator?',
     seoTitle: 'Is Your Home Ready for a Backup Generator? | All Wired',
     metaDescription:
-      'Utah winter storms and canyon winds can knock out power for days. Learn what it takes to prepare your home for a backup generator. Call (801) 800-2828.',
+      'Utah winter storms and canyon winds can knock out power for days. Learn what it takes to prepare your home for a backup generator. Call (385) 553-0246.',
     mainKeyword: 'Home backup generator',
     secondaryKeywords: [
       'generator installation American Fork',
@@ -643,7 +643,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Electrical Safety Checklist for Homeowners',
     seoTitle: 'Electrical Safety Checklist for Homeowners | All Wired',
     metaDescription:
-      'Protect your home and family from electrical hazards. Use this practical safety checklist for panels, outlets, smoke alarms, and grounding. Call (801) 800-2828.',
+      'Protect your home and family from electrical hazards. Use this practical safety checklist for panels, outlets, smoke alarms, and grounding. Call (385) 553-0246.',
     mainKeyword: 'Electrical safety inspection',
     secondaryKeywords: [
       'home electrical inspection American Fork',
@@ -710,7 +710,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'What to Expect During a Home Electrical Wiring Project',
     seoTitle: 'What to Expect During a Home Electrical Wiring Project | All Wired',
     metaDescription:
-      'Planning a basement finish, remodel, or rewiring in Utah? Learn the step-by-step process from permits and rough-in to final inspection. Call (801) 800-2828.',
+      'Planning a basement finish, remodel, or rewiring in Utah? Learn the step-by-step process from permits and rough-in to final inspection. Call (385) 553-0246.',
     mainKeyword: 'Home electrical wiring',
     secondaryKeywords: [
       'home electrical wiring American Fork',

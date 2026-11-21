@@ -1,8 +1,8 @@
 export const BUSINESS = {
   name: 'All Wired',
   legalName: 'All Wired LLC',
-  phone: '(801) 800-2828',
-  phoneHref: 'tel:+18018002828',
+  phone: '(385) 553-0246',
+  phoneHref: 'tel:+13855530246',
   website: 'https://www.allwiredamericanfork.com/',
   mapsLink: 'https://maps.app.goo.gl/8q2jbX66YRr7w4si7',
   mapsEmbed:
@@ -106,7 +106,7 @@ export const SERVICES: ServiceInfo[] = [
     faqs: [
       {
         q: 'Does All Wired offer emergency electrical repair?',
-        a: 'Yes. All Wired offers emergency electrical services. If you have an urgent safety concern, call (801) 800-2828 and we will discuss availability.',
+        a: 'Yes. All Wired offers emergency electrical services. If you have an urgent safety concern, call (385) 553-0246 and we will discuss availability.',
       },
       {
         q: 'How do I know if an outlet is dangerous?',
@@ -119,7 +119,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Electrical Repair in American Fork, UT | All Wired',
     metaDescription:
-      'Need electrical repair in American Fork, UT? All Wired fixes outlets, switches, breakers, and fixtures. Licensed electrician with emergency service. Call (801) 800-2828.',
+      'Need electrical repair in American Fork, UT? All Wired fixes outlets, switches, breakers, and fixtures. Licensed electrician with emergency service. Call (385) 553-0246.',
   },
   {
     slug: 'electrical-panel-upgrade',
@@ -173,7 +173,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Electrical Panel Upgrade in American Fork, UT | All Wired',
     metaDescription:
-      'Upgrade your electrical panel in American Fork, UT with All Wired. Licensed electrician handling permits, utility coordination, and installation. Call (801) 800-2828.',
+      'Upgrade your electrical panel in American Fork, UT with All Wired. Licensed electrician handling permits, utility coordination, and installation. Call (385) 553-0246.',
   },
   {
     slug: 'ev-charger-installation',
@@ -226,7 +226,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'EV Charger Installation in American Fork, UT | All Wired',
     metaDescription:
-      'Install a Level 2 EV charger at your American Fork, UT home or business with All Wired. Licensed electrician handling permits and panel upgrades. Call (801) 800-2828.',
+      'Install a Level 2 EV charger at your American Fork, UT home or business with All Wired. Licensed electrician handling permits and panel upgrades. Call (385) 553-0246.',
   },
   {
     slug: 'remodel-and-addition-electrical',
@@ -279,7 +279,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Remodel & Addition Electrical in American Fork, UT | All Wired',
     metaDescription:
-      'Complete electrical wiring for home additions and remodels in American Fork, UT. Licensed electrician handling rough-in, fixtures, and permits. Call (801) 800-2828.',
+      'Complete electrical wiring for home additions and remodels in American Fork, UT. Licensed electrician handling rough-in, fixtures, and permits. Call (385) 553-0246.',
   },
   {
     slug: 'residential-electrician',
@@ -323,7 +323,7 @@ export const SERVICES: ServiceInfo[] = [
       },
       {
         q: 'Do you offer free estimates for home electrical work?',
-        a: 'Yes. All Wired offers free project estimates. Call (801) 800-2828 to discuss your project and get an estimate.',
+        a: 'Yes. All Wired offers free project estimates. Call (385) 553-0246 to discuss your project and get an estimate.',
       },
       {
         q: 'Are you licensed for residential electrical work in Utah?',
@@ -332,7 +332,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Residential Electrician in American Fork, UT | All Wired',
     metaDescription:
-      'Residential electrician serving American Fork, UT and nearby areas. Repairs, panel upgrades, EV chargers, remodel wiring, and more. Licensed and experienced. Call (801) 800-2828.',
+      'Residential electrician serving American Fork, UT and nearby areas. Repairs, panel upgrades, EV chargers, remodel wiring, and more. Licensed and experienced. Call (385) 553-0246.',
   },
   {
     slug: 'commercial-electrician',
@@ -385,7 +385,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Commercial Electrician in American Fork, UT | All Wired',
     metaDescription:
-      'Commercial electrician in American Fork, UT. Panel upgrades, wiring, EV chargers, and tenant improvements for businesses. Licensed and experienced. Call (801) 800-2828.',
+      'Commercial electrician in American Fork, UT. Panel upgrades, wiring, EV chargers, and tenant improvements for businesses. Licensed and experienced. Call (385) 553-0246.',
   },
   {
     slug: 'lighting-installation',
@@ -438,7 +438,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Lighting Installation in American Fork, UT | All Wired',
     metaDescription:
-      'Lighting installation in American Fork, UT. Recessed lighting, ceiling fans, outdoor lighting, and fixture upgrades. Licensed electrician. Call (801) 800-2828.',
+      'Lighting installation in American Fork, UT. Recessed lighting, ceiling fans, outdoor lighting, and fixture upgrades. Licensed electrician. Call (385) 553-0246.',
   },
   {
     slug: 'outlet-and-switch-installation',
@@ -491,7 +491,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Outlet & Switch Installation in American Fork, UT | All Wired',
     metaDescription:
-      'Outlet and switch installation in American Fork, UT. GFCI outlets, smart switches, dimmers, and new outlets. Licensed electrician. Call (801) 800-2828.',
+      'Outlet and switch installation in American Fork, UT. GFCI outlets, smart switches, dimmers, and new outlets. Licensed electrician. Call (385) 553-0246.',
   },
   {
     slug: 'surge-protection',
@@ -544,7 +544,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Surge Protection in American Fork, UT | All Wired',
     metaDescription:
-      'Whole-home surge protection in American Fork, UT. Protect your appliances and electronics from power surges. Licensed electrician. Call (801) 800-2828.',
+      'Whole-home surge protection in American Fork, UT. Protect your appliances and electronics from power surges. Licensed electrician. Call (385) 553-0246.',
   },
   {
     slug: 'electrical-safety-inspection',
@@ -597,7 +597,7 @@ export const SERVICES: ServiceInfo[] = [
     ],
     metaTitle: 'Electrical Safety Inspection in American Fork, UT | All Wired',
     metaDescription:
-      'Electrical safety inspection in American Fork, UT. Comprehensive check of your panel, wiring, outlets, and grounding. Licensed electrician. Call (801) 800-2828.',
+      'Electrical safety inspection in American Fork, UT. Comprehensive check of your panel, wiring, outlets, and grounding. Licensed electrician. Call (385) 553-0246.',
   },
 ];
 
@@ -702,7 +702,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in American Fork, UT | All Wired LLC',
     metaDescription:
-      'Licensed electrician based in American Fork, UT. 40+ years experience providing repairs, 200A panel upgrades, EV chargers, and wiring. Call (801) 800-2828.',
+      'Licensed electrician based in American Fork, UT. 40+ years experience providing repairs, 200A panel upgrades, EV chargers, and wiring. Call (385) 553-0246.',
   },
   {
     slug: 'lehi-ut',
@@ -765,7 +765,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Lehi, UT | Panel Upgrades & EV Chargers | All Wired',
     metaDescription:
-      'Licensed electrician serving Lehi, UT and Silicon Slopes. Expert 200A panel upgrades, basement wiring, and Level 2 EV charger installations. Call (801) 800-2828.',
+      'Licensed electrician serving Lehi, UT and Silicon Slopes. Expert 200A panel upgrades, basement wiring, and Level 2 EV charger installations. Call (385) 553-0246.',
   },
   {
     slug: 'highland-ut',
@@ -824,7 +824,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Highland, UT | Custom Wiring & Generators | All Wired',
     metaDescription:
-      'Licensed electrician serving Highland, UT. High-capacity panel upgrades, detached workshop wiring, backup generators, and EV chargers. Call (801) 800-2828.',
+      'Licensed electrician serving Highland, UT. High-capacity panel upgrades, detached workshop wiring, backup generators, and EV chargers. Call (385) 553-0246.',
   },
   {
     slug: 'alpine-ut',
@@ -883,7 +883,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Alpine, UT | Luxury Home Wiring & 400A Panels | All Wired',
     metaDescription:
-      'Premier licensed electrician serving Alpine, UT. 400-amp service upgrades, chandelier installations, backup generators, and custom wiring. Call (801) 800-2828.',
+      'Premier licensed electrician serving Alpine, UT. 400-amp service upgrades, chandelier installations, backup generators, and custom wiring. Call (385) 553-0246.',
   },
   {
     slug: 'pleasant-grove-ut',
@@ -942,7 +942,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Pleasant Grove, UT | Panel Upgrades & Repairs | All Wired',
     metaDescription:
-      'Licensed electrician serving Pleasant Grove, UT. Fast repairs, 200A panel upgrades, EV charger installation, and kitchen/bath rewiring. Call (801) 800-2828.',
+      'Licensed electrician serving Pleasant Grove, UT. Fast repairs, 200A panel upgrades, EV charger installation, and kitchen/bath rewiring. Call (385) 553-0246.',
   },
   {
     slug: 'lindon-ut',
@@ -1001,7 +1001,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Lindon, UT | Residential & Commercial | All Wired',
     metaDescription:
-      'Licensed electrician serving Lindon, UT. Commercial 3-phase wiring, residential panel upgrades, EV chargers, and shop sub-panels. Call (801) 800-2828.',
+      'Licensed electrician serving Lindon, UT. Commercial 3-phase wiring, residential panel upgrades, EV chargers, and shop sub-panels. Call (385) 553-0246.',
   },
   {
     slug: 'cedar-hills-ut',
@@ -1060,7 +1060,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Cedar Hills, UT | Panel Upgrades & EV Chargers | All Wired',
     metaDescription:
-      'Licensed residential electrician serving Cedar Hills, UT. Basement electrical wiring, 200A panel upgrades, EV chargers, and surge protection. Call (801) 800-2828.',
+      'Licensed residential electrician serving Cedar Hills, UT. Basement electrical wiring, 200A panel upgrades, EV chargers, and surge protection. Call (385) 553-0246.',
   },
   {
     slug: 'saratoga-springs-ut',
@@ -1119,7 +1119,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Saratoga Springs, UT | EV Chargers & Basements | All Wired',
     metaDescription:
-      'Licensed electrician serving Saratoga Springs, UT. Expert basement wiring, Level 2 EV chargers, hot tub disconnects, and panel upgrades. Call (801) 800-2828.',
+      'Licensed electrician serving Saratoga Springs, UT. Expert basement wiring, Level 2 EV chargers, hot tub disconnects, and panel upgrades. Call (385) 553-0246.',
   },
   {
     slug: 'orem-ut',
@@ -1174,7 +1174,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Orem, UT | Panel Upgrades & Repairs | All Wired',
     metaDescription:
-      'Licensed electrician serving Orem, UT. 200-amp panel upgrades, rental safety inspections, EV chargers, and remodel rewiring. Call (801) 800-2828.',
+      'Licensed electrician serving Orem, UT. 200-amp panel upgrades, rental safety inspections, EV chargers, and remodel rewiring. Call (385) 553-0246.',
   },
   {
     slug: 'provo-ut',
@@ -1229,7 +1229,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Provo, UT | Historic Rewiring & Panels | All Wired',
     metaDescription:
-      'Licensed electrician serving Provo, UT. Historic home rewiring, 200A panel upgrades, EV chargers, and commercial electrical work. Call (801) 800-2828.',
+      'Licensed electrician serving Provo, UT. Historic home rewiring, 200A panel upgrades, EV chargers, and commercial electrical work. Call (385) 553-0246.',
   },
   {
     slug: 'draper-ut',
@@ -1284,7 +1284,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in Draper, UT | 400A Panels & Generators | All Wired',
     metaDescription:
-      'Licensed electrician serving Draper, UT. 400-amp service upgrades, automatic backup generators, EV charger installation, and luxury wiring. Call (801) 800-2828.',
+      'Licensed electrician serving Draper, UT. 400-amp service upgrades, automatic backup generators, EV charger installation, and luxury wiring. Call (385) 553-0246.',
   },
 ];
 
@@ -1331,7 +1331,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     tagline: 'Reliable troubleshooting, breaker repairs, panel replacements, and safety upgrades in American Fork & Lehi',
     seoTitle: 'Electrical Repair & Panel Upgrades in American Fork, UT | All Wired',
     metaDescription:
-      'Professional electrical repair and panel upgrade services in American Fork, UT. Troubleshooting, circuit breaker repairs, panel replacements, and inspections. Call (801) 800-2828.',
+      'Professional electrical repair and panel upgrade services in American Fork, UT. Troubleshooting, circuit breaker repairs, panel replacements, and inspections. Call (385) 553-0246.',
     h1: 'Electrical Repair and Panel Upgrade Services in American Fork, UT',
     primaryKeyword: 'Electrical repair American Fork UT',
     secondaryKeywords: [
@@ -1411,7 +1411,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
         h2: 'Electrical Repair Services in American Fork and Lehi',
         lead: 'Fast, local service from master electricians living and working right here in Utah County.',
         body: [
-          'All Wired is based right in American Fork, UT. When you call (801) 800-2828, you speak directly with an experienced electrical contractor—not an out-of-state call center. We provide same-day response for urgent repairs and flexible scheduling for panel upgrades throughout American Fork, Lehi, Pleasant Grove, and neighboring communities.',
+          'All Wired is based right in American Fork, UT. When you call (385) 553-0246, you speak directly with an experienced electrical contractor—not an out-of-state call center. We provide same-day response for urgent repairs and flexible scheduling for panel upgrades throughout American Fork, Lehi, Pleasant Grove, and neighboring communities.',
         ],
       },
     ],
@@ -1426,7 +1426,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
       },
       {
         q: 'What should I do if an outlet stops working or sparks?',
-        a: 'Turn off the circuit breaker controlling that outlet immediately to eliminate fire risk. Do not attempt to use the outlet, and call All Wired at (801) 800-2828 for a licensed inspection and repair.',
+        a: 'Turn off the circuit breaker controlling that outlet immediately to eliminate fire risk. Do not attempt to use the outlet, and call All Wired at (385) 553-0246 for a licensed inspection and repair.',
       },
       {
         q: 'Do you offer emergency electrical repair service in American Fork and Lehi?',
@@ -1441,7 +1441,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     tagline: 'New construction wiring, basement finishing, dedicated circuits, and ceiling fan installations',
     seoTitle: 'Electrical Wiring & Installation in American Fork, UT | All Wired',
     metaDescription:
-      'Complete residential and commercial electrical wiring in American Fork, UT. New construction, remodel, basement wiring, dedicated circuits, and ceiling fans. Call (801) 800-2828.',
+      'Complete residential and commercial electrical wiring in American Fork, UT. New construction, remodel, basement wiring, dedicated circuits, and ceiling fans. Call (385) 553-0246.',
     h1: 'Professional Electrical Wiring and Installation in American Fork, Utah',
     primaryKeyword: 'Electrical wiring American Fork UT',
     secondaryKeywords: [
@@ -1543,7 +1543,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     tagline: 'Indoor recessed canless LED lighting, chandeliers, outdoor landscape, and security illumination',
     seoTitle: 'Lighting Installation in American Fork, UT | All Wired LLC',
     metaDescription:
-      'Indoor and outdoor lighting installation in American Fork, UT. Recessed LED lighting, chandeliers, landscape lighting, and energy-efficient fixtures. Call (801) 800-2828.',
+      'Indoor and outdoor lighting installation in American Fork, UT. Recessed LED lighting, chandeliers, landscape lighting, and energy-efficient fixtures. Call (385) 553-0246.',
     h1: 'Indoor and Outdoor Lighting Installation in American Fork, UT',
     primaryKeyword: 'Lighting installation American Fork UT',
     secondaryKeywords: [
@@ -1614,7 +1614,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
         h2: 'Lighting Services Across Utah County',
         lead: 'Serving American Fork, Lehi, Pleasant Grove, Highland, Alpine, Orem, and Provo.',
         body: [
-          'From our headquarters in American Fork, All Wired brings prompt, professional lighting installation to homes throughout Utah County. Call (801) 800-2828 to schedule a free estimate on your lighting project.',
+          'From our headquarters in American Fork, All Wired brings prompt, professional lighting installation to homes throughout Utah County. Call (385) 553-0246 to schedule a free estimate on your lighting project.',
         ],
       },
     ],
@@ -1640,7 +1640,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     tagline: 'Standby generator installation, manual transfer switches, and reliable backup power solutions in American Fork',
     seoTitle: 'Generator Installation & Backup Power in American Fork, UT',
     metaDescription:
-      'Home backup generator installation and standby power solutions in American Fork, UT. Whole-home generators, manual and automatic transfer switches, and emergency wiring. Call (801) 800-2828.',
+      'Home backup generator installation and standby power solutions in American Fork, UT. Whole-home generators, manual and automatic transfer switches, and emergency wiring. Call (385) 553-0246.',
     h1: 'Home Generator Installation and Backup Power in American Fork, UT',
     primaryKeyword: 'Generator installation American Fork UT',
     secondaryKeywords: [
@@ -1705,7 +1705,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
         h2: 'Generator Installation in American Fork and Nearby Areas',
         lead: 'Local master electricians serving American Fork, Lehi, Highland, Alpine, and Utah County.',
         body: [
-          'All Wired provides transparent estimates, permit handling, and expert installation. Call (801) 800-2828 today to discuss the ideal backup power solution for your home.',
+          'All Wired provides transparent estimates, permit handling, and expert installation. Call (385) 553-0246 today to discuss the ideal backup power solution for your home.',
         ],
       },
     ],
@@ -1731,7 +1731,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     tagline: 'Level 2 home electric vehicle charging station installation, 240V circuits, and electrical load evaluations',
     seoTitle: 'EV Charger Installation American Fork, UT | All Wired LLC',
     metaDescription:
-      'Professional Level 2 home EV charger installation in American Fork, UT. 240V dedicated circuits, panel load assessments, Tesla & universal chargers. Call (801) 800-2828.',
+      'Professional Level 2 home EV charger installation in American Fork, UT. 240V dedicated circuits, panel load assessments, Tesla & universal chargers. Call (385) 553-0246.',
     h1: 'Professional Home EV Charger Installation in American Fork, UT',
     primaryKeyword: 'EV charger installation American Fork UT',
     secondaryKeywords: [
@@ -1798,7 +1798,7 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
         h2: 'Frequently Asked Questions About EV Chargers',
         lead: 'Answers to the most common questions about charging an electric vehicle at home.',
         body: [
-          'See our frequently asked questions below, or call (801) 800-2828 to discuss your vehicle and home setup directly with a licensed electrician.',
+          'See our frequently asked questions below, or call (385) 553-0246 to discuss your vehicle and home setup directly with a licensed electrician.',
         ],
       },
     ],

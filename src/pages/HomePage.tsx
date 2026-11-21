@@ -57,7 +57,7 @@ const homeFaqs = [
   },
   {
     q: 'Do you offer free estimates on electrical projects?',
-    a: 'Yes. All Wired LLC provides free, transparent project estimates for homeowners and businesses in American Fork, Lehi, and surrounding Utah County communities. Call (801) 800-2828 or submit our online request form to get started.',
+    a: 'Yes. All Wired LLC provides free, transparent project estimates for homeowners and businesses in American Fork, Lehi, and surrounding Utah County communities. Call (385) 553-0246 or submit our online request form to get started.',
   },
   {
     q: 'Do you provide emergency electrical services in American Fork, UT?',
@@ -84,7 +84,7 @@ export default function HomePage() {
     <>
       <Seo
         title="Electrician in American Fork, UT | All Wired LLC"
-        description="Looking for a reliable electrician in American Fork, UT? All Wired LLC provides electrical repairs, panel upgrades, wiring, lighting and EV charger installation. Call (801) 800-2828."
+        description="Looking for a reliable electrician in American Fork, UT? All Wired LLC provides electrical repairs, panel upgrades, wiring, lighting and EV charger installation. Call (385) 553-0246."
         path="/"
         jsonLd={jsonLd}
         ogImage={heroImage}
@@ -763,7 +763,7 @@ export default function HomePage() {
       {/* Section 9: Final CTA */}
       <CtaSection
         title="Ready to Request a Quote from All Wired LLC?"
-        subtitle="Speak with a licensed master electrician with over 40 years of Utah County experience. Call (801) 800-2828 for free estimates and emergency services."
+        subtitle="Speak with a licensed master electrician with over 40 years of Utah County experience. Call (385) 553-0246 for free estimates and emergency services."
       />
     </>
   );

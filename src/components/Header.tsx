@@ -154,7 +154,7 @@ export default function Header() {
             </nav>
 
             <div className="hidden lg:block">
-              <CallButton variant="small" label={`(${BUSINESS.phone.replace(/[()]/g, '').split(' ')[0]}) 800-2828`} />
+              <CallButton variant="small" label={BUSINESS.phone} />
             </div>
 
             <button

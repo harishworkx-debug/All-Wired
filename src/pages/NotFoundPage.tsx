@@ -9,7 +9,7 @@ export default function NotFoundPage() {
     <>
       <Seo
         title="Page Not Found | All Wired"
-        description="The page you are looking for could not be found. Call All Wired at (801) 800-2828 for electrical service in American Fork, UT."
+        description="The page you are looking for could not be found. Call All Wired at (385) 553-0246 for electrical service in American Fork, UT."
         path="/404"
         noindex={true}
       />

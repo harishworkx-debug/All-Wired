@@ -22,7 +22,7 @@ export default function ServiceAreasPage() {
     <>
       <Seo
         title="Service Areas | All Wired Electrician in Utah County"
-        description="All Wired serves American Fork, Lehi, Pleasant Grove, Highland, Alpine, Cedar Hills, Lindon, Orem, Provo, and other Utah County communities. Call (801) 800-2828 to confirm availability."
+        description="All Wired serves American Fork, Lehi, Pleasant Grove, Highland, Alpine, Cedar Hills, Lindon, Orem, Provo, and other Utah County communities. Call (385) 553-0246 to confirm availability."
         path="/service-areas"
         jsonLd={jsonLd}
       />

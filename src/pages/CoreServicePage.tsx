@@ -283,7 +283,7 @@ export default function CoreServicePage({
     ? `${service.name} in ${location.city}, ${location.state} | All Wired LLC`
     : service.seoTitle;
   const pageDescription = location
-    ? `Looking for professional ${service.name.toLowerCase()} in ${location.city}, UT? All Wired LLC provides master craftsmanship, code compliance & upfront estimates. Call (801) 800-2828.`
+    ? `Looking for professional ${service.name.toLowerCase()} in ${location.city}, UT? All Wired LLC provides master craftsmanship, code compliance & upfront estimates. Call (385) 553-0246.`
     : service.metaDescription;
   const heroH1 = location
     ? `${service.name} in ${location.city}, ${location.state}`
@@ -316,7 +316,7 @@ export default function CoreServicePage({
         '@type': 'Electrician',
         name: BUSINESS.legalName,
         alternateName: BUSINESS.name,
-        telephone: '+1-801-800-2828',
+        telephone: '+1-385-553-0246',
         url: BUSINESS.website,
       },
       areaServed: location

@@ -21,7 +21,7 @@ export default function AboutPage() {
     <>
       <Seo
         title="About All Wired | Licensed Electrician in American Fork, UT"
-        description="All Wired is a licensed electrician in American Fork, UT with over 40 years of experience. Offering personalized service, free estimates, and emergency electrical work. Call (801) 800-2828."
+        description="All Wired is a licensed electrician in American Fork, UT with over 40 years of experience. Offering personalized service, free estimates, and emergency electrical work. Call (385) 553-0246."
         path="/about"
         jsonLd={jsonLd}
       />
