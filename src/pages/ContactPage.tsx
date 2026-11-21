@@ -168,7 +168,7 @@ export default function ContactPage() {
                             type="tel"
                             id="phone"
                             required
-                            placeholder="(801) 000-0000"
+                            placeholder="(385) 000-0000"
                             value={formData.phone}
                             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                             className="mt-1.5 w-full rounded-xl border border-navy-200 px-4 py-2.5 text-sm text-navy-900 outline-none transition-all focus:border-electric-600 focus:ring-2 focus:ring-electric-600/20"
