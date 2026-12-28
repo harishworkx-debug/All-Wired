@@ -880,10 +880,14 @@ export const LOCATIONS: LocationInfo[] = [
         q: 'Do you service homes in the Alpine Cove and Alpine Bench neighborhoods?',
         a: 'Yes, we regularly work on luxury estates throughout Alpine Cove, Box Elder Canyon, and the foothills.',
       },
+      {
+        q: 'Do you offer emergency electrician services in Alpine, UT?',
+        a: 'Yes. All Wired provides prompt emergency electrical troubleshooting and repair in Alpine, UT for urgent issues like power outages, tripping main breakers, or burning odors. Call (385) 553-0246 to speak directly with our electrician.',
+      },
     ],
-    metaTitle: 'Electrician in Alpine, UT | Luxury Home Wiring & 400A Panels | All Wired',
+    metaTitle: 'Emergency Electrician in Alpine, UT | All Wired',
     metaDescription:
-      'Premier licensed electrician serving Alpine, UT. 400-amp service upgrades, chandelier installations, backup generators, and custom wiring. Call (385) 553-0246.',
+      'Need an emergency electrician in Alpine, UT? All Wired offers fast troubleshooting, 400-amp service upgrades, backup generators, and custom wiring with fair pricing. Call (385) 553-0246.',
   },
   {
     slug: 'pleasant-grove-ut',
@@ -1439,18 +1443,18 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     name: 'Wiring and Installations',
     shortName: 'Wiring & Installations',
     tagline: 'New construction wiring, basement finishing, dedicated circuits, and ceiling fan installations',
-    seoTitle: 'Electrical Wiring & Installation in American Fork, UT | All Wired',
+    seoTitle: 'Electrical Wiring & Rewiring in American Fork, UT | All Wired',
     metaDescription:
-      'Complete residential and commercial electrical wiring in American Fork, UT. New construction, remodel, basement wiring, dedicated circuits, and ceiling fans. Call (385) 553-0246.',
-    h1: 'Professional Electrical Wiring and Installation in American Fork, Utah',
-    primaryKeyword: 'Electrical wiring American Fork UT',
+      'Need electrical wiring or rewiring in American Fork, UT? All Wired provides residential & commercial wiring, whole-home rewiring, remodel circuits, and clean workmanship. Call (385) 553-0246.',
+    h1: 'Electrical Wiring & Rewiring in American Fork, Utah',
+    primaryKeyword: 'Wiring and rewiring American Fork UT',
     secondaryKeywords: [
+      'Electrical wiring installation Utah',
       'Home electrical wiring American Fork',
+      'Whole-home rewiring Utah County',
       'New construction electrical wiring Utah County',
       'Basement electrical wiring American Fork',
       'Dedicated circuit installation American Fork',
-      'Ceiling fan installation American Fork',
-      'Commercial electrical wiring American Fork',
     ],
     icon: 'Plug',
     image: 'https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
@@ -1533,6 +1537,10 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
       {
         q: 'Why does my microwave or vacuum trip the breaker in the living room?',
         a: 'This happens when multiple outlets share a single 15-amp circuit. High-draw appliances should be on dedicated 20-amp circuits to prevent overloads and tripped breakers.',
+      },
+      {
+        q: 'When should I consider whole-home rewiring in Utah?',
+        a: 'Older homes with ungrounded two-prong outlets, cloth-insulated wiring, aluminum branch circuits, or frequent breaker trips should be evaluated for partial or whole-home rewiring to meet modern safety standards.',
       },
     ],
   },
