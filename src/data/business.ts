@@ -1443,10 +1443,10 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     name: 'Wiring and Installations',
     shortName: 'Wiring & Installations',
     tagline: 'New construction wiring, basement finishing, dedicated circuits, and ceiling fan installations',
-    seoTitle: 'Electrical Wiring & Rewiring in American Fork, UT | All Wired',
+    seoTitle: 'Electrical Wiring & Rewiring Services in American Fork, UT | All Wired',
     metaDescription:
-      'Need electrical wiring or rewiring in American Fork, UT? All Wired provides residential & commercial wiring, whole-home rewiring, remodel circuits, and clean workmanship. Call (385) 553-0246.',
-    h1: 'Electrical Wiring & Rewiring in American Fork, Utah',
+      'Need electrical wiring or rewiring in American Fork, UT? All Wired provides whole-house rewiring, partial rewiring, remodel circuits, dedicated circuits, and clean workmanship. Call (385) 553-0246.',
+    h1: 'Electrical Wiring & Rewiring Services in American Fork, UT',
     primaryKeyword: 'Wiring and rewiring American Fork UT',
     secondaryKeywords: [
       'Electrical wiring installation Utah',
@@ -1461,11 +1461,34 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     imageAlt: 'Electrician installing residential electrical wiring and junction boxes in American Fork UT',
     sections: [
       {
-        h2: 'Residential Electrical Wiring Services',
-        lead: 'Safe, code-certified wiring for new builds, additions, remodels, and home upgrades.',
+        h2: 'Residential Wiring & Rewiring Services',
+        lead: 'Safe, code-certified wiring and rewiring for new builds, older homes, additions, and remodels.',
         body: [
-          'High quality electrical wiring is the backbone of a safe and reliable home. From running new Romex circuits to replacing outdated cloth-insulated wiring, All Wired provides meticulous residential wiring services throughout American Fork and Utah County.',
-          'Every wire we pull is sized correctly for breaker amperage, neatly secured, and terminated inside fire-resistant junction boxes following strict National Electrical Code (NEC) guidelines.',
+          "Your home's electrical wiring plays an important role in keeping your property safe and powering the devices and appliances you depend on every day. Damaged, outdated, or insufficient wiring can create electrical problems, interrupt daily activities, and make it difficult to support modern electrical demands.",
+          'All Wired provides electrical wiring, rewiring, and installation services in American Fork, Utah, and surrounding Utah County communities. Whether you are planning a home renovation, adding new electrical circuits, replacing damaged wiring, or considering a complete home rewiring project, our team can help evaluate your electrical needs and discuss practical solutions.',
+        ],
+      },
+      {
+        h2: 'Whole-House & Partial Home Rewiring',
+        lead: 'Targeted rewiring for problem circuits or complete whole-home electrical system upgrades.',
+        body: [
+          'Older electrical systems may need attention when wiring becomes damaged, deteriorated, or unsuitable for the property’s current electrical requirements. A professional assessment can help determine whether partial repairs or more extensive rewiring is appropriate.',
+          'For homes with cloth-insulated wiring, ungrounded two-prong outlets, or aluminum branch circuits, we perform clean whole-house or partial rewiring to bring your system up to current National Electrical Code (NEC) standards.',
+        ],
+      },
+      {
+        h2: 'Signs Your Home May Need Electrical Rewiring',
+        lead: 'Recognizing early warning signs helps prevent electrical hazards and recurring outages.',
+        body: [
+          'These signs do not automatically mean your entire home needs rewiring. A professional electrical evaluation can help identify the appropriate solution.',
+        ],
+        points: [
+          'Frequently tripping circuit breakers',
+          'Flickering or inconsistently working lights',
+          'Damaged electrical outlets or switches',
+          'Electrical wiring that shows visible deterioration',
+          'Insufficient electrical capacity for modern appliances',
+          'Electrical problems during home renovations',
         ],
       },
       {

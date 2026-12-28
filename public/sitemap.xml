@@ -1254,4 +1254,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.allwiredamericanfork.com/blog/electrical-wiring-vs-rewiring-what-does-your-utah-home-need</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.allwiredamericanfork.com/blog/7-signs-your-home-needs-electrical-rewiring</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.allwiredamericanfork.com/blog/when-to-upgrade-your-electrical-panel-for-an-ev-charger</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.allwiredamericanfork.com/blog/what-does-an-electrical-safety-inspection-include</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.allwiredamericanfork.com/blog/how-much-does-whole-house-rewiring-cost-in-utah</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.allwiredamericanfork.com/blog/do-you-need-a-dedicated-circuit-for-your-ev-charger</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

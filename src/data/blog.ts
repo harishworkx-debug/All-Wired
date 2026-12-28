@@ -781,6 +781,216 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'electrical-wiring-vs-rewiring-what-does-your-utah-home-need',
+    title: 'Electrical Wiring vs. Rewiring: What Does Your Utah Home Need?',
+    metaDescription:
+      'Learn the difference between new electrical wiring and home rewiring in Utah. Find out when partial repairs work and when whole-home rewiring is safer. Call (385) 553-0246.',
+    category: 'Home Wiring',
+    readTime: '5 min read',
+    publishedAt: '2026-12-28',
+    author: 'All Wired Electrical Team',
+    image: 'https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
+    imageAlt: 'Electrician inspecting residential wiring and junction boxes in Utah',
+    excerpt:
+      'Understanding whether your Utah home needs new circuit wiring, partial rewiring, or a full-home rewire starts with knowing the age and condition of your system.',
+    sections: [
+      {
+        h2: 'New Electrical Wiring vs. Home Rewiring',
+        paragraphs: [
+          'New electrical wiring involves running fresh copper circuits for additions, basement finishes, dedicated appliances, or new construction. Rewiring, on the other hand, replaces aging, damaged, or ungrounded wiring that can no longer safely carry modern loads.',
+          'Many Utah County homes built decades ago still have two-prong ungrounded outlets or overloaded branch circuits. An evaluation helps determine whether adding a few dedicated circuits solves the issue or if aging wiring needs replacement.',
+        ],
+      },
+      {
+        h2: 'When Partial Rewiring Makes Sense',
+        paragraphs: [
+          'You do not always need a whole-house rewire. If only a kitchen, bathroom, or specific branch circuit has deteriorated insulation or overloaded outlets, targeted partial rewiring can restore safety without disturbing finished rooms.',
+        ],
+        internalLink: {
+          anchor: 'electrical wiring and rewiring services in American Fork',
+          url: '/wiring-and-installations',
+          context: 'Explore our full capabilities for',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'How do I know if my home needs rewiring or just a new circuit?',
+        a: 'If breakers trip only when running a specific appliance, a dedicated circuit may be enough. If you have widespread flickering lights, warm outlets, or ungrounded two-prong receptacles, a rewiring evaluation is recommended.',
+      },
+    ],
+  },
+  {
+    slug: '7-signs-your-home-needs-electrical-rewiring',
+    title: '7 Signs Your Home Needs Electrical Rewiring',
+    metaDescription:
+      'Notice flickering lights, tripping breakers, or warm outlets? Discover 7 warning signs your Utah home needs electrical rewiring. Call (385) 553-0246.',
+    category: 'Home Wiring',
+    readTime: '5 min read',
+    publishedAt: '2026-12-28',
+    author: 'All Wired Electrical Team',
+    image: 'https://images.pexels.com/photos/2898199/pexels-photo-2898199.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
+    imageAlt: 'Licensed electrician checking residential electrical panel and wiring',
+    excerpt:
+      'Outdated or damaged wiring often gives warning signs before a major failure. Here are 7 signs it is time for a professional rewiring inspection.',
+    sections: [
+      {
+        h2: 'Warning Signs You Should Not Ignore',
+        paragraphs: [
+          '1. Frequently tripping circuit breakers. 2. Flickering or dimming lights when appliances turn on. 3. Discolored, warm, or buzzing outlets and switches. 4. Persistent burning or plastic odors near panels or receptacles.',
+          '5. Two-prong ungrounded outlets throughout the home. 6. Visible cloth-insulated or brittle wiring in the attic or basement. 7. Heavy reliance on extension cords and power strips.',
+        ],
+        internalLink: {
+          anchor: 'home wiring and rewiring evaluation',
+          url: '/wiring-and-installations',
+          context: 'If you notice any of these signs, schedule a',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is cloth-insulated wiring dangerous?',
+        a: 'Over time, cloth insulation becomes brittle and can crumble, exposing live conductors. Having a licensed electrician inspect and replace aging wiring reduces fire risk.',
+      },
+    ],
+  },
+  {
+    slug: 'when-to-upgrade-your-electrical-panel-for-an-ev-charger',
+    title: 'When to Upgrade Your Electrical Panel for an EV Charger',
+    metaDescription:
+      'Planning a Level 2 EV charger in Utah? Learn when a 100A panel needs a 200A upgrade and how load calculations work. Call (385) 553-0246.',
+    category: 'EV Charging',
+    readTime: '5 min read',
+    publishedAt: '2026-12-28',
+    author: 'All Wired Electrical Team',
+    image: 'https://images.pexels.com/photos/9800002/pexels-photo-9800002.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
+    imageAlt: 'Home Level 2 EV charger installation in Utah garage',
+    excerpt:
+      'Adding a 40A to 60A Level 2 EV charger puts a continuous load on your home electrical system. Find out when your panel can handle it and when an upgrade is required.',
+    sections: [
+      {
+        h2: '100-Amp vs. 200-Amp Panels for EV Charging',
+        paragraphs: [
+          'A Level 2 EV charger typically requires a dedicated 240V circuit rated between 40 and 60 amps. Homes with older 100-amp panels—especially those with electric dryers, ranges, or AC units—often lack the spare capacity for continuous EV charging.',
+          'Before installing a charger, we perform an NEC load calculation to verify whether your existing panel has safe headroom or if a 200-amp panel upgrade is the right long-term solution.',
+        ],
+        internalLink: {
+          anchor: 'EV charger installation and panel assessments',
+          url: '/ev-chargers-and-modern-power',
+          context: 'Learn more about our',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I install a Level 2 EV charger on a 100-amp panel?',
+        a: 'Sometimes, if your overall household electrical load is low or if a load-management device is used. A licensed electrician can run a load calculation to confirm.',
+      },
+    ],
+  },
+  {
+    slug: 'what-does-an-electrical-safety-inspection-include',
+    title: 'What Does an Electrical Safety Inspection Include?',
+    metaDescription:
+      'Buying a home or concerned about aging wiring in Utah? See what a thorough electrical safety inspection covers, from panels to GFCI outlets. Call (385) 553-0246.',
+    category: 'Home Wiring',
+    readTime: '4 min read',
+    publishedAt: '2026-12-28',
+    author: 'All Wired Electrical Team',
+    image: 'https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
+    imageAlt: 'Electrician testing circuit breakers during a home electrical safety inspection',
+    excerpt:
+      'Whether you are buying an older Utah home or troubleshooting recurring issues, an electrical safety inspection uncovers hidden hazards.',
+    sections: [
+      {
+        h2: 'Key Areas Checked During an Inspection',
+        paragraphs: [
+          'A comprehensive electrical safety inspection evaluates your main service panel, breaker condition, grounding and bonding, GFCI and AFCI protection, visible wiring in basements/attics, and outlet polarity.',
+          'We also check for double-tapped breakers, overheating connections, and code compliance issues that commonly appear in older Utah County homes.',
+        ],
+        internalLink: {
+          anchor: 'electrical repair and safety inspection services',
+          url: '/electrical-repairs-and-upgrades',
+          context: 'Schedule your inspection through our',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'How long does a residential electrical inspection take?',
+        a: 'Most standard home electrical safety inspections take 1 to 2 hours depending on the size and age of the property.',
+      },
+    ],
+  },
+  {
+    slug: 'how-much-does-whole-house-rewiring-cost-in-utah',
+    title: 'How Much Does Whole-House Rewiring Cost in Utah?',
+    metaDescription:
+      'Planning a whole-house rewire in Utah? Learn what factors affect rewiring costs, from home square footage and wall access to panel upgrades. Call (385) 553-0246.',
+    category: 'Home Wiring',
+    readTime: '5 min read',
+    publishedAt: '2026-12-28',
+    author: 'All Wired Electrical Team',
+    image: 'https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
+    imageAlt: 'Residential electrical rewiring project in Utah County',
+    excerpt:
+      'Whole-house rewiring costs depend on home size, accessibility, and whether a panel upgrade is included. Here is what Utah homeowners should expect.',
+    sections: [
+      {
+        h2: 'Factors That Determine Rewiring Cost',
+        paragraphs: [
+          'Every home is different. Key factors include total square footage, number of stories, basement or attic access, drywall repair needs, and whether the main electrical panel also needs upgrading.',
+          'Because we provide transparent, upfront estimates after inspecting your home, you know the exact scope and pricing before any work begins.',
+        ],
+        internalLink: {
+          anchor: 'whole-house rewiring and wiring services',
+          url: '/wiring-and-installations',
+          context: 'Request a clear, itemized estimate for',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Do you provide free estimates for rewiring projects?',
+        a: 'Yes. Call (385) 553-0246 to schedule an on-site evaluation and receive a straightforward estimate.',
+      },
+    ],
+  },
+  {
+    slug: 'do-you-need-a-dedicated-circuit-for-your-ev-charger',
+    title: 'Do You Need a Dedicated Circuit for Your EV Charger?',
+    metaDescription:
+      'Wondering about EV charger electrical requirements in Utah? Learn why Level 2 chargers require a dedicated 240V circuit and proper breaker sizing. Call (385) 553-0246.',
+    category: 'EV Charging',
+    readTime: '4 min read',
+    publishedAt: '2026-12-28',
+    author: 'All Wired Electrical Team',
+    image: 'https://images.pexels.com/photos/9800002/pexels-photo-9800002.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
+    imageAlt: 'Dedicated 240V EV charger circuit installation in American Fork',
+    excerpt:
+      'Sharing a garage circuit with a Level 2 EV charger leads to tripped breakers and overheating. Here is why a dedicated 240V circuit is essential.',
+    sections: [
+      {
+        h2: 'Why EV Chargers Require a Dedicated 240V Circuit',
+        paragraphs: [
+          'National Electrical Code (NEC) requires Level 2 EV chargers to be installed on a dedicated branch circuit sized for continuous duty (125% of the charger’s maximum amperage).',
+          'For example, a 48-amp hardwired charger requires a 60-amp breaker and appropriately sized copper wiring. Dedicated circuits prevent nuisance tripping and keep your garage wiring safe.',
+        ],
+        internalLink: {
+          anchor: 'dedicated EV charger circuit installation',
+          url: '/ev-chargers-and-modern-power',
+          context: 'Get safe, code-compliant',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I plug a Level 2 EV charger into a regular 120V garage outlet?',
+        a: 'No. Standard 120V outlets only support slow Level 1 charging. Level 2 charging requires a dedicated 240V circuit.',
+      },
+    ],
+  },
 ];
 
 export function getAllBlogPosts(): BlogPost[] {
