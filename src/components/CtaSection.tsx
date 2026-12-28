@@ -1,15 +1,18 @@
 import { Phone } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { BUSINESS } from '@/data/business';
 import CallButton from './CallButton';
 
 interface CtaSectionProps {
   title?: string;
   subtitle?: string;
+  ctaLabel?: string;
 }
 
 export default function CtaSection({
   title = 'Ready to Get Started?',
   subtitle = 'Call All Wired today to discuss your electrical needs. We offer free estimates and emergency service.',
+  ctaLabel,
 }: CtaSectionProps) {
   return (
     <section className="bg-navy-900 py-16 lg:py-20">
@@ -25,9 +28,15 @@ export default function CtaSection({
             </h2>
             <p className="mt-4 max-w-xl text-base text-gray-300 sm:text-lg">{subtitle}</p>
             <div className="mt-7 flex flex-col items-center gap-3 sm:flex-row">
-              <CallButton variant="primary" label={`Call ${BUSINESS.phone}`} />
-              <p className="text-sm text-gray-400">Free estimates · Emergency service available</p>
+              <CallButton variant="primary" label={ctaLabel ?? `Call ${BUSINESS.phone}`} />
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center rounded-xl border border-white/25 bg-white/10 px-5 py-3 text-base font-semibold text-white transition-all hover:bg-white/20"
+              >
+                Request an Estimate
+              </Link>
             </div>
+            <p className="mt-4 text-sm text-gray-400">Free estimates · Emergency service available</p>
           </div>
         </div>
       </div>
