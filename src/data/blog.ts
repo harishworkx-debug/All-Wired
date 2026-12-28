@@ -784,12 +784,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'electrical-wiring-vs-rewiring-what-does-your-utah-home-need',
     title: 'Electrical Wiring vs. Rewiring: What Does Your Utah Home Need?',
+    seoTitle: 'Electrical Wiring vs. Rewiring: What Does Your Utah Home Need? | All Wired',
+    mainKeyword: 'wiring and rewiring',
+    secondaryKeywords: ['electrical wiring Utah', 'home rewiring American Fork'],
+    targetService: { name: 'Wiring & Installations', url: '/wiring-and-installations', anchorText: 'Electrical Wiring & Rewiring Services' },
     metaDescription:
       'Learn the difference between new electrical wiring and home rewiring in Utah. Find out when partial repairs work and when whole-home rewiring is safer. Call (385) 553-0246.',
     category: 'Home Wiring',
     readTime: '5 min read',
-    publishedAt: '2026-12-28',
-    author: 'All Wired Electrical Team',
+    publishDate: '2026-12-28',
     image: 'https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
     imageAlt: 'Electrician inspecting residential wiring and junction boxes in Utah',
     excerpt:
@@ -824,12 +827,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: '7-signs-your-home-needs-electrical-rewiring',
     title: '7 Signs Your Home Needs Electrical Rewiring',
+    seoTitle: '7 Signs Your Home Needs Electrical Rewiring | All Wired',
+    mainKeyword: 'home rewiring',
+    secondaryKeywords: ['signs home needs rewiring', 'electrical rewiring Utah'],
+    targetService: { name: 'Wiring & Installations', url: '/wiring-and-installations', anchorText: 'Electrical Wiring & Rewiring Services' },
     metaDescription:
       'Notice flickering lights, tripping breakers, or warm outlets? Discover 7 warning signs your Utah home needs electrical rewiring. Call (385) 553-0246.',
     category: 'Home Wiring',
     readTime: '5 min read',
-    publishedAt: '2026-12-28',
-    author: 'All Wired Electrical Team',
+    publishDate: '2026-12-28',
     image: 'https://images.pexels.com/photos/2898199/pexels-photo-2898199.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
     imageAlt: 'Licensed electrician checking residential electrical panel and wiring',
     excerpt:
@@ -858,12 +864,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'when-to-upgrade-your-electrical-panel-for-an-ev-charger',
     title: 'When to Upgrade Your Electrical Panel for an EV Charger',
+    seoTitle: 'When to Upgrade Your Electrical Panel for an EV Charger | All Wired',
+    mainKeyword: 'panel upgrade for EV charger',
+    secondaryKeywords: ['200A panel upgrade EV charger', 'EV charger panel capacity Utah'],
+    targetService: { name: 'EV Chargers & Modern Power', url: '/ev-chargers-and-modern-power', anchorText: 'EV Charger Installation Services' },
     metaDescription:
       'Planning a Level 2 EV charger in Utah? Learn when a 100A panel needs a 200A upgrade and how load calculations work. Call (385) 553-0246.',
     category: 'EV Charging',
     readTime: '5 min read',
-    publishedAt: '2026-12-28',
-    author: 'All Wired Electrical Team',
+    publishDate: '2026-12-28',
     image: 'https://images.pexels.com/photos/9800002/pexels-photo-9800002.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
     imageAlt: 'Home Level 2 EV charger installation in Utah garage',
     excerpt:
@@ -892,12 +901,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'what-does-an-electrical-safety-inspection-include',
     title: 'What Does an Electrical Safety Inspection Include?',
+    seoTitle: 'What Does an Electrical Safety Inspection Include? | All Wired',
+    mainKeyword: 'electrical safety inspection',
+    secondaryKeywords: ['home electrical inspection Utah', 'electrical safety check'],
+    targetService: { name: 'Electrical Repairs & Upgrades', url: '/electrical-repairs-and-upgrades', anchorText: 'Electrical Safety Inspection & Repairs' },
     metaDescription:
       'Buying a home or concerned about aging wiring in Utah? See what a thorough electrical safety inspection covers, from panels to GFCI outlets. Call (385) 553-0246.',
     category: 'Home Wiring',
     readTime: '4 min read',
-    publishedAt: '2026-12-28',
-    author: 'All Wired Electrical Team',
+    publishDate: '2026-12-28',
     image: 'https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
     imageAlt: 'Electrician testing circuit breakers during a home electrical safety inspection',
     excerpt:
@@ -926,12 +938,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-much-does-whole-house-rewiring-cost-in-utah',
     title: 'How Much Does Whole-House Rewiring Cost in Utah?',
+    seoTitle: 'How Much Does Whole-House Rewiring Cost in Utah? | All Wired',
+    mainKeyword: 'house rewiring cost Utah',
+    secondaryKeywords: ['whole house rewiring estimate', 'electrical rewiring cost'],
+    targetService: { name: 'Wiring & Installations', url: '/wiring-and-installations', anchorText: 'Electrical Wiring & Rewiring Services' },
     metaDescription:
       'Planning a whole-house rewire in Utah? Learn what factors affect rewiring costs, from home square footage and wall access to panel upgrades. Call (385) 553-0246.',
     category: 'Home Wiring',
     readTime: '5 min read',
-    publishedAt: '2026-12-28',
-    author: 'All Wired Electrical Team',
+    publishDate: '2026-12-28',
     image: 'https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
     imageAlt: 'Residential electrical rewiring project in Utah County',
     excerpt:
@@ -960,12 +975,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'do-you-need-a-dedicated-circuit-for-your-ev-charger',
     title: 'Do You Need a Dedicated Circuit for Your EV Charger?',
+    seoTitle: 'Do You Need a Dedicated Circuit for Your EV Charger? | All Wired',
+    mainKeyword: 'EV charger electrical requirements',
+    secondaryKeywords: ['dedicated 240V circuit EV charger', 'Level 2 EV charger wiring'],
+    targetService: { name: 'EV Chargers & Modern Power', url: '/ev-chargers-and-modern-power', anchorText: 'EV Charger Installation Services' },
     metaDescription:
       'Wondering about EV charger electrical requirements in Utah? Learn why Level 2 chargers require a dedicated 240V circuit and proper breaker sizing. Call (385) 553-0246.',
     category: 'EV Charging',
     readTime: '4 min read',
-    publishedAt: '2026-12-28',
-    author: 'All Wired Electrical Team',
+    publishDate: '2026-12-28',
     image: 'https://images.pexels.com/photos/9800002/pexels-photo-9800002.jpeg?auto=compress&cs=tinysrgb&h=900&w=1600',
     imageAlt: 'Dedicated 240V EV charger circuit installation in American Fork',
     excerpt:
