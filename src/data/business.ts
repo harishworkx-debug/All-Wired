@@ -702,7 +702,7 @@ export const LOCATIONS: LocationInfo[] = [
     ],
     metaTitle: 'Electrician in American Fork, UT | All Wired LLC',
     metaDescription:
-      'Licensed electrician based in American Fork, UT. 40+ years experience providing repairs, 200A panel upgrades, EV chargers, and wiring. Call (385) 553-0246.',
+      'Need an electrician in American Fork, Utah? Explore residential and commercial electrical repairs, wiring, panel upgrades and installations from All Wired.',
   },
   {
     slug: 'lehi-ut',
@@ -1443,10 +1443,10 @@ export const CORE_SERVICES: CoreServiceInfo[] = [
     name: 'Wiring and Installations',
     shortName: 'Wiring & Installations',
     tagline: 'New construction wiring, basement finishing, dedicated circuits, and ceiling fan installations',
-    seoTitle: 'Electrical Wiring & Rewiring Services in American Fork, UT | All Wired',
+    seoTitle: 'Electrical Wiring & Rewiring Services in Utah | All Wired',
     metaDescription:
-      'Need electrical wiring or rewiring in American Fork, UT? All Wired provides whole-house rewiring, partial rewiring, remodel circuits, dedicated circuits, and clean workmanship. Call (385) 553-0246.',
-    h1: 'Electrical Wiring & Rewiring Services in American Fork, UT',
+      'Need electrical wiring or home rewiring in Utah? Explore professional wiring, replacement and installation services from All Wired. Request an estimate.',
+    h1: 'Professional Electrical Wiring and Rewiring Services in Utah',
     primaryKeyword: 'Wiring and rewiring American Fork UT',
     secondaryKeywords: [
       'Electrical wiring installation Utah',
