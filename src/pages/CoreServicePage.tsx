@@ -699,6 +699,7 @@ export default function CoreServicePage({
       <CtaSection
         title={`Ready to Schedule ${service.name} in American Fork?`}
         subtitle="Speak with a licensed electrician today. Free estimates, emergency service, and over 40 years of experience serving Utah County."
+        ctaLabel={`Call for ${service.shortName}`}
       />
     </>
   );

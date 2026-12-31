@@ -260,6 +260,7 @@ export default function ServiceLocationPage({
       <CtaSection
         title={`Call All Wired for ${service.name} in ${location.city}`}
         subtitle="Speak with a licensed electrician today. Free estimates, emergency service, and over 40 years of experience serving Utah County."
+        ctaLabel={`Call for ${service.name}`}
       />
     </>
   );
